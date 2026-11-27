@@ -1,7 +1,7 @@
 # Olá, eu sou a Hanna Mesquita! 👋
 
 - 🎓 Graduanda em **Engenharia de Software** pela **Universidade Federal do Amazonas (UFAM)**.
-- 💼 Atualmente atuo como estagiária no escritório da **Bemol**, onde aprendo e aplico meus conhecimentos em Análise de Dados. E nas horas vagas sou teacher de inglês na Get It School Manaus.
+- 💼 Atualmente atuo como estagiária no escritório da **Bemol**, onde aprendo e aplico meus conhecimentos em Análise de Dados. E nas horas vagas sou professora de inglês na Wayuu School Manaus.
   Estou empre em busca de novos conhecimentos, aprimorando minhas habilidades em desenvolvimento de software e boas práticas.
 
 ### 📫 Como me encontrar
